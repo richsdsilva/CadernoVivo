@@ -1,5 +1,5 @@
 // Guarda o CadernoVivo no celular para funcionar sem internet.
-const VERSAO = 'cadernovivo-1798397544';
+const VERSAO = 'cadernovivo-1798397964';
 const ARQUIVOS = ['./', './index.html', './manifest.webmanifest', './icone.png'];
 self.addEventListener('install', e => {
   self.skipWaiting();
